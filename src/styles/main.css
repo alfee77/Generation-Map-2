@@ -1,0 +1,10 @@
+/* ============================================================
+   GENERATION MAP - MAIN STYLESHEET
+   ============================================================ */
+
+@import "./base.css";
+@import "./layout.css";
+@import "./controls.css";
+@import "./map.css";
+@import "./history.css";
+@import "./responsive.css";

@@ -1,0 +1,72 @@
+/* ============================================================
+   2. APPLICATION HEADER
+   ============================================================ */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 22px;
+  background: #ffffff;
+  border-bottom: 1px solid #dbe3ea;
+}
+
+.app-title {
+  min-width: 200px;
+}
+
+.app-title h1 {
+  margin: 0;
+  font-size: 21px;
+  color: #183c5a;
+}
+
+.app-subtitle {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ============================================================
+   4. DASHBOARD LAYOUT
+   ============================================================ */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px;
+  height: calc(100vh - 115px);
+  min-height: 500px;
+}
+
+/* Add history column when the panel is visible */
+
+.dashboard:has(#generation-history:not([hidden])) {
+  grid-template-columns: 290px minmax(0, 1fr) minmax(340px, 400px);
+}
+
+/* ============================================================
+   5. LEFT SIDEBAR
+   ============================================================ */
+
+.sidebar {
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.sidebar-section {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #334155;
+}
