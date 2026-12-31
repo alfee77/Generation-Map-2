@@ -39,3 +39,19 @@
   margin-top: 5px;
   padding-left: 5px;
 }
+
+/* ============================================================
+   WIND TURBINE TOOLTIPS
+   ============================================================ */
+
+.turbine-tooltip {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  min-width: 180px;
+}
+
+.turbine-tooltip strong {
+  font-size: 13px;
+  color: #145a32;
+}

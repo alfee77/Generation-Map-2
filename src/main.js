@@ -1,5 +1,6 @@
 import Chart from "chart.js/auto";
 import { LeafletMap, TileLayer, CircleMarker, LayerGroup } from "leaflet";
+import { initialiseTurbineLayer } from "./turbines.js";
 
 import "leaflet/dist/leaflet.css";
 
@@ -2149,6 +2150,8 @@ async function initialiseStations() {
   initialiseStationSearch();
 
   await onGenerationTimeChanged();
+  // Initialise individual wind turbine locations
+  await initialiseTurbineLayer(generationMap);
 }
 
 initialiseStations();
