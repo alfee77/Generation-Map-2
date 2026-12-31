@@ -21,33 +21,6 @@
       </div>
 
       <!-- Generation time selector -->
-
-      <section id="time-selector">
-        <div class="time-selector-heading">
-          <strong>Generation Time</strong>
-          <span id="time-zone-label">UK local time</span>
-        </div>
-
-        <div class="time-controls">
-          <button id="time-back" type="button">◀ −5 min</button>
-
-          <input
-            type="datetime-local"
-            id="generation-time"
-            step="60"
-            aria-label="Selected generation time"
-          />
-
-          <button id="time-forward" type="button">+5 min ▶</button>
-
-          <button id="time-now" type="button">Now</button>
-        </div>
-
-        <div class="time-status">
-          Selected time:
-          <strong id="selected-time-display"></strong>
-        </div>
-      </section>
     </header>
 
     <!-- =====================================================
@@ -130,69 +103,103 @@
       </section>
 
       <!-- ===================================================
+     RIGHT SIDEBAR
+=================================================== -->
+
+      <aside class="right-sidebar" aria-label="Generation controls and history">
+        <!-- Generation time selector -->
+
+        <section id="time-selector" class="right-sidebar-section">
+          <div class="time-selector-heading">
+            <strong>Generation Time</strong>
+            <span id="time-zone-label">UK local time</span>
+          </div>
+
+          <div class="time-controls">
+            <button id="time-back" type="button">◀ −5 min</button>
+
+            <input
+              type="datetime-local"
+              id="generation-time"
+              step="60"
+              aria-label="Selected generation time"
+            />
+
+            <button id="time-forward" type="button">+5 min ▶</button>
+
+            <button id="time-now" type="button">Now</button>
+          </div>
+
+          <div class="time-status">
+            Selected time:
+            <strong id="selected-time-display"></strong>
+          </div>
+        </section>
+        <!-- ===================================================
          GENERATION HISTORY PANEL
     =================================================== -->
 
-      <aside
-        id="generation-history"
-        class="history-panel"
-        aria-label="Generation history"
-        hidden
-      >
-        <!-- Panel header -->
+        <aside
+          id="generation-history"
+          class="history-panel"
+          aria-label="Generation history"
+          hidden
+        >
+          <!-- Panel header -->
 
-        <div class="history-header">
-          <div class="history-title">
-            <span class="history-eyebrow"> GENERATION HISTORY </span>
+          <div class="history-header">
+            <div class="history-title">
+              <span class="history-eyebrow"> GENERATION HISTORY </span>
 
-            <h2 id="history-station-name">Station name</h2>
+              <h2 id="history-station-name">Station name</h2>
 
-            <p id="history-period"></p>
-          </div>
-
-          <!-- Panel controls -->
-
-          <div class="history-actions">
-            <button
-              id="toggle-history"
-              type="button"
-              title="Collapse charts"
-              aria-label="Collapse charts"
-              aria-expanded="true"
-              aria-controls="history-content"
-            >
-              −
-            </button>
-
-            <button
-              id="close-history"
-              type="button"
-              title="Close history"
-              aria-label="Close history"
-            >
-              ×
-            </button>
-          </div>
-        </div>
-
-        <!-- Historical generation charts -->
-
-        <div id="history-content">
-          <section class="history-section">
-            <h3>Station generation</h3>
-
-            <div class="chart-container">
-              <canvas id="station-history-chart"></canvas>
+              <p id="history-period"></p>
             </div>
-          </section>
 
-          <section class="history-section">
-            <h3>Individual BMUs</h3>
+            <!-- Panel controls -->
 
-            <!-- Populated dynamically by main.js -->
-            <div id="bmu-history-charts"></div>
-          </section>
-        </div>
+            <div class="history-actions">
+              <button
+                id="toggle-history"
+                type="button"
+                title="Collapse charts"
+                aria-label="Collapse charts"
+                aria-expanded="true"
+                aria-controls="history-content"
+              >
+                −
+              </button>
+
+              <button
+                id="close-history"
+                type="button"
+                title="Close history"
+                aria-label="Close history"
+              >
+                ×
+              </button>
+            </div>
+          </div>
+
+          <!-- Historical generation charts -->
+
+          <div id="history-content">
+            <section class="history-section">
+              <h3>Station generation</h3>
+
+              <div class="chart-container">
+                <canvas id="station-history-chart"></canvas>
+              </div>
+            </section>
+
+            <section class="history-section">
+              <h3>Individual BMUs</h3>
+
+              <!-- Populated dynamically by main.js -->
+              <div id="bmu-history-charts"></div>
+            </section>
+          </div>
+        </aside>
       </aside>
     </main>
 

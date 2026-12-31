@@ -796,6 +796,13 @@ let adjustedBMUPositions = new Map();
 let generationRequestId = 0;
 
 async function onGenerationTimeChanged() {
+  // Refresh charts for the currently selected station
+  const historyPanel = document.getElementById("generation-history");
+
+  if (selectedHistoryStation && historyPanel && !historyPanel.hidden) {
+    void openStationHistory(selectedHistoryStation);
+  }
+
   const requestId = ++generationRequestId;
 
   const selectedTime = new Date(selectedGenerationTime);
@@ -821,6 +828,14 @@ async function onGenerationTimeChanged() {
     if (requestId === generationRequestId) {
       console.error("Failed to update generation positions:", error);
     }
+  }
+
+  // ----------------------------------------------------------
+  // REFRESH HISTORICAL CHARTS
+  // ----------------------------------------------------------
+
+  if (selectedHistoryStation && historyPanel && !historyPanel.hidden) {
+    openStationHistory(selectedHistoryStation);
   }
 }
 
@@ -1980,6 +1995,8 @@ function initialiseHistoryPanelControls() {
   closeButton.addEventListener("click", () => {
     historyRequestId++;
 
+    selectedHistoryStation = null;
+
     panel.hidden = true;
   });
 }
@@ -2063,7 +2080,12 @@ function renderBMUHistoryCharts(historyData) {
 
 let historyRequestId = 0;
 
+// Currently selected station for historical charts
+let selectedHistoryStation = null;
+
 async function openStationHistory(station) {
+  selectedHistoryStation = station;
+
   const requestId = ++historyRequestId;
 
   const panel = document.getElementById("generation-history");
