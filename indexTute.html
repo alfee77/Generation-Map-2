@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module">
+      import { LeafletMap, TileLayer } from "leaflet";
+      import "leaflet/styles.css";
+
+      const map = new LeafletMap("map").setView([54.5, -3], 5);
+
+      new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution:
+          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      }).addTo(map);
+      // the map code goes here
+    </script>
+  </head>
+  <body>
+    <h1>Here's a leaflet map!</h1>
+    <div id="map" style="height: 400px"></div>
+  </body>
+</html>
