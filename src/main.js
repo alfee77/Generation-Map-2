@@ -63,10 +63,11 @@ let allStations = [];
 const stationMarkers = new Map();
 
 // ============================================================
-// CIRCLE SIZING
+// CIRCLE SIZING WITH ZOOM SCALING
 // ============================================================
 
-// Radius proportional to square root of installed capacity
+const REFERENCE_ZOOM = 5;
+const ZOOM_GROWTH = 1.25;
 
 function circleRadius(mw) {
   const value = Number(mw);
@@ -75,7 +76,49 @@ function circleRadius(mw) {
     return 0;
   }
 
-  return 0.6 * Math.sqrt(value);
+  // Base radius proportional to square root of MW
+  const baseRadius = 0.6 * Math.sqrt(value);
+
+  // Increase circle size as map zooms in
+  const zoom = generationMap.getZoom();
+
+  const zoomScale = Math.pow(ZOOM_GROWTH, zoom - REFERENCE_ZOOM);
+
+  return baseRadius * zoomScale;
+}
+
+// ============================================================
+// UPDATE CIRCLE SIZES ON ZOOM
+// ============================================================
+
+function updateCircleSizes() {
+  // Resize installed capacity circles
+  stationMarkers.forEach((circle, station) => {
+    const capacity = Number(station.installedCapacity);
+
+    circle.setRadius(circleRadius(capacity));
+  });
+
+  // Resize adjusted generation circles
+  outputCircles.forEach((circle, station) => {
+    const capacity = Number(station.installedCapacity);
+
+    const bmus = Array.isArray(station.bmus) ? [...new Set(station.bmus)] : [];
+
+    let totalAdjusted = 0;
+
+    bmus.forEach((bmu) => {
+      const position = adjustedBMUPositions.get(bmu);
+
+      if (position?.adjustedMW != null) {
+        totalAdjusted += position.adjustedMW;
+      }
+    });
+
+    const displayedMW = Math.min(capacity, Math.max(0, totalAdjusted));
+
+    circle.setRadius(circleRadius(displayedMW));
+  });
 }
 
 // ============================================================
@@ -2158,6 +2201,9 @@ async function initialiseStations() {
   drawStations(stations);
 
   updateCapacitySummary();
+
+  // Resize generation circles whenever zoom changes
+  generationMap.on("zoomend", updateCircleSizes);
 
   initialiseStationSearch();
 
