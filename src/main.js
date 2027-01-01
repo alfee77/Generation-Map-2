@@ -32,6 +32,15 @@ const colours = {
 
 const generationMap = new LeafletMap("map").setView([55.5, -3], 5);
 
+// ========================================
+// CAPACITY AND OUTPUT FOREGROUND PANE
+// ========================================
+
+if (!generationMap.getPane("generationPane")) {
+  generationMap.createPane("generationPane");
+}
+
+generationMap.getPane("generationPane").style.zIndex = 450;
 // OpenStreetMap background
 
 new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -307,6 +316,8 @@ function drawStations(stations) {
 
     const circle = new CircleMarker([lat, lon], {
       radius: circleRadius(capacity),
+
+      pane: "generationPane",
 
       // Thin grey capacity outline
       color: "#808080",
@@ -1316,6 +1327,7 @@ function updateGenerationCircles() {
     // --------------------------------------------------------
 
     const outputCircle = new CircleMarker(outerCircle.getLatLng(), {
+      pane: "generationPane",
       radius: circleRadius(displayedMW),
 
       color: colour,
