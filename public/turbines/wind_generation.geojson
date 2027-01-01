@@ -143764,40 +143764,6 @@
         "type": "Point",
         "coordinates": [-2.5004411, 56.9736145]
       }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6003556228",
-      "properties": {
-        "@id": "node/6003556228",
-        "generator:method": "wind_turbine",
-        "generator:output:electricity": "2.3 MW",
-        "generator:source": "wind",
-        "generator:type": "horizontal_axis",
-        "manufacturer": "Siemens",
-        "power": "generator",
-        "rotor:diameter": "93",
-        "@relations": [
-          {
-            "role": "generator",
-            "rel": 8837824,
-            "reltags": {
-              "name": "Mid Hill Wind Farm",
-              "operator": "Fred Olsen Renewables",
-              "plant:output:electricity": "75.9 MW",
-              "plant:source": "wind",
-              "power": "plant",
-              "repd:id": "4667;4627",
-              "site": "wind_farm",
-              "type": "site"
-            }
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-2.4940145, 56.9747021]
-      }
     }
   ]
 }
