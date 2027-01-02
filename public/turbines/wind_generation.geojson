@@ -143798,6 +143798,912 @@
         "type": "Point",
         "coordinates": [-2.4940145, 56.9747021]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "way/638134401",
+      "properties": {
+        "@id": "way/638134401",
+        "@relations": [
+          {
+            "role": "access",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-2.3929735, 56.8339381],
+          [-2.3930293, 56.8339551],
+          [-2.3932627, 56.8340433],
+          [-2.3935625, 56.8342045],
+          [-2.3937129, 56.834322],
+          [-2.3942148, 56.8346621],
+          [-2.3963619, 56.8359826],
+          [-2.3965762, 56.8360875],
+          [-2.3982422, 56.8370607],
+          [-2.398437, 56.8371491],
+          [-2.3987789, 56.8373697],
+          [-2.3993418, 56.8376797],
+          [-2.399462, 56.8377272],
+          [-2.3995962, 56.8377555],
+          [-2.3997248, 56.8377599],
+          [-2.3998624, 56.8377531],
+          [-2.4025341, 56.8373504],
+          [-2.402811, 56.8373089],
+          [-2.4030943, 56.8372595],
+          [-2.4032848, 56.8372097],
+          [-2.4034502, 56.8371512],
+          [-2.4035946, 56.8370717],
+          [-2.4037635, 56.836961],
+          [-2.404021, 56.8367896],
+          [-2.4041646, 56.8367276],
+          [-2.404324, 56.836684],
+          [-2.4045027, 56.8366631],
+          [-2.4047164, 56.836657],
+          [-2.404946, 56.8366631],
+          [-2.4052028, 56.8366893],
+          [-2.4054069, 56.8367224],
+          [-2.406308, 56.8368925],
+          [-2.4074274, 56.8370864],
+          [-2.4078847, 56.8371656],
+          [-2.4086158, 56.8372982],
+          [-2.4087928, 56.8373174],
+          [-2.4089635, 56.8373244],
+          [-2.4092489, 56.8373087],
+          [-2.4097641, 56.8372563],
+          [-2.4100654, 56.8372148],
+          [-2.4103256, 56.837162],
+          [-2.4105737, 56.8370952],
+          [-2.4108231, 56.8370123],
+          [-2.4112097, 56.8368622],
+          [-2.4121197, 56.8365008],
+          [-2.412461, 56.8363481],
+          [-2.4127146, 56.8362024],
+          [-2.413622, 56.8356338],
+          [-2.4138606, 56.8354739],
+          [-2.4140149, 56.8353484],
+          [-2.4140994, 56.8352626],
+          [-2.4142241, 56.8350953],
+          [-2.4143314, 56.8348884],
+          [-2.4143703, 56.8347659],
+          [-2.414664, 56.833446],
+          [-2.4148293, 56.832778],
+          [-2.4149358, 56.8322301]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/638134404",
+      "properties": {
+        "@id": "way/638134404",
+        "@relations": [
+          {
+            "role": "access",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-2.4092489, 56.8373087],
+          [-2.4094217, 56.8372361],
+          [-2.4095075, 56.8371686],
+          [-2.4095504, 56.8370914],
+          [-2.4095615, 56.8370094],
+          [-2.4095554, 56.8363451],
+          [-2.4095786, 56.8360116],
+          [-2.4095504, 56.8355898],
+          [-2.4095597, 56.835143],
+          [-2.4095817, 56.8348763],
+          [-2.4095554, 56.8347608],
+          [-2.4097697, 56.8345709]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/638134400",
+      "properties": {
+        "@id": "way/638134400",
+        "@relations": [
+          {
+            "role": "substation",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-2.4077683, 56.8374037],
+          [-2.4072622, 56.8373139],
+          [-2.4072933, 56.837267],
+          [-2.4072187, 56.8372463],
+          [-2.4073909, 56.837125],
+          [-2.4074454, 56.8370381],
+          [-2.4079245, 56.8371216],
+          [-2.4077683, 56.8374037]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/638134403",
+      "properties": {
+        "@id": "way/638134403",
+        "@relations": [
+          {
+            "role": "access",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-2.4034502, 56.8371512],
+          [-2.40338, 56.8372317],
+          [-2.403333, 56.8373131],
+          [-2.4032234, 56.8377375],
+          [-2.4030237, 56.8384735],
+          [-2.4028945, 56.8390497]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644657",
+      "properties": {
+        "@id": "node/4768644657",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4095528, 56.8374155]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644658",
+      "properties": {
+        "@id": "node/4768644658",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4043442, 56.8364843]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644659",
+      "properties": {
+        "@id": "node/4768644659",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3994363, 56.8369112]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644660",
+      "properties": {
+        "@id": "node/4768644660",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4030618, 56.8391538]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644661",
+      "properties": {
+        "@id": "node/4768644661",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4093264, 56.8349453]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644662",
+      "properties": {
+        "@id": "node/4768644662",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4141136, 56.8348131]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768644663",
+      "properties": {
+        "@id": "node/4768644663",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 8849887,
+            "reltags": {
+              "name": "Tullo Farm",
+              "operator": "West Coast Energy (agents for Tullo Wind Ltd and GE Wind)",
+              "plant:output:electricity": "17.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "3190;4422",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4147436, 56.8321285]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654266",
+      "properties": {
+        "@id": "node/6463654266",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4140446, 56.8390415]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654267",
+      "properties": {
+        "@id": "node/6463654267",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.409831, 56.8415325]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654268",
+      "properties": {
+        "@id": "node/6463654268",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.404858, 56.843802]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654269",
+      "properties": {
+        "@id": "node/6463654269",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.4031236, 56.8413941]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654270",
+      "properties": {
+        "@id": "node/6463654270",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3983148, 56.8425496]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654271",
+      "properties": {
+        "@id": "node/6463654271",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3975528, 56.8447976]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654272",
+      "properties": {
+        "@id": "node/6463654272",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3927535, 56.8419649]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654273",
+      "properties": {
+        "@id": "node/6463654273",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3888934, 56.8415906]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654274",
+      "properties": {
+        "@id": "node/6463654274",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3932309, 56.8386943]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6463654275",
+      "properties": {
+        "@id": "node/6463654275",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2500 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Nordex",
+        "power": "generator",
+        "rotor:diameter": "80",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 9576299,
+            "reltags": {
+              "name": "Tullo Extension (Easter Tulloch)",
+              "operator": "N R Gammie Partnership",
+              "plant:output:electricity": "25 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4365",
+              "site": "wind_farm",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3975986, 56.839882]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8739049539",
+      "properties": {
+        "@id": "node/8739049539",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2350 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Enercon",
+        "power": "generator",
+        "rotor:diameter": "82",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 12863969,
+            "reltags": {
+              "name": "Brownieleys Wind Farm",
+              "operator": "Brownieleys Renewables/Muirden Energy",
+              "plant:output:electricity": "7.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4348",
+              "turbines": "3",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3768618, 56.8427944]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8739049849",
+      "properties": {
+        "@id": "node/8739049849",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2350 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Enercon",
+        "power": "generator",
+        "rotor:diameter": "82",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 12863969,
+            "reltags": {
+              "name": "Brownieleys Wind Farm",
+              "operator": "Brownieleys Renewables/Muirden Energy",
+              "plant:output:electricity": "7.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4348",
+              "turbines": "3",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3683996, 56.8483687]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8739050427",
+      "properties": {
+        "@id": "node/8739050427",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "2350 kW",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "manufacturer": "Enercon",
+        "power": "generator",
+        "rotor:diameter": "82",
+        "@relations": [
+          {
+            "role": "generator",
+            "rel": 12863969,
+            "reltags": {
+              "name": "Brownieleys Wind Farm",
+              "operator": "Brownieleys Renewables/Muirden Energy",
+              "plant:output:electricity": "7.5 MW",
+              "plant:source": "wind",
+              "power": "plant",
+              "repd:id": "4348",
+              "turbines": "3",
+              "type": "site"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3725847, 56.8455197]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10658347404",
+      "properties": {
+        "@id": "node/10658347404",
+        "generator:method": "wind_turbine",
+        "generator:output:electricity": "yes",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "power": "generator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.390971, 56.8220099]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10751687617",
+      "properties": {
+        "@id": "node/10751687617",
+        "generator:method": "wind_turbine",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "power": "generator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3558324, 56.8334976]
+      }
     }
   ]
 }
